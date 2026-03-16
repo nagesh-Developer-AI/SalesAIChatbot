@@ -1,0 +1,69 @@
+User Purchase Questions
+
+what amit purchased
+what did amit buy
+show purchases of amit
+list products bought by amit
+what products amit bought
+what did rahul purchase
+show orders of john
+what items did rohit buy
+show me amit purchases
+which products were bought by amit
+
+Ask who bought a product.
+
+who bought iphone
+which users bought laptop
+who purchased samsung phone
+who bought dell laptop
+who ordered ipad
+which customers bought headphones
+who purchased smartwatch
+who bought tv
+who ordered camera
+who bought keyboard
+
+
+Ask about purchases in a city.
+
+products purchased in pune
+items bought in mumbai
+what products were sold in bangalore
+purchases in delhi
+what was sold in hyderabad
+products bought in chennai
+sales in pune
+items purchased in kolkata
+products sold in jaipur
+orders in nagpur
+
+
+Ask about products above a certain price.
+
+products above 50000
+items costing more than 20000
+products above 10000
+show purchases above 30000
+items more than 15000
+products greater than 25000
+items above 40000
+show products above 1000
+products costing above 5000
+items above 70000
+
+
+Ask about purchases after a year.
+
+purchases after 2023
+orders after 2024
+products bought after 2022
+sales after 2021
+items purchased after 2020
+products bought after 2023
+orders after 2022
+purchases after 2024
+items after 2023
+products sold after 2022
+
+

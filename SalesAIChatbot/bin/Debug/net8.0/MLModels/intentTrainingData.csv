@@ -1,0 +1,36 @@
+Question,Intent
+top selling product,TopProductQuery
+most sold product,TopProductQuery
+highest selling item,TopProductQuery
+which product sold the most,TopProductQuery
+best selling product,TopProductQuery
+most active user,TopUserQuery
+top customer,TopUserQuery
+user with highest purchases,TopUserQuery
+who bought most products,TopUserQuery
+highest buying customer,TopUserQuery
+recent purchases,RecentQuery
+latest purchases,RecentQuery
+recent orders,RecentQuery
+latest sales,RecentQuery
+recent transactions,RecentQuery
+electronics sales,CategoryQuery
+electronics products sold,CategoryQuery
+products in electronics category,CategoryQuery
+electronics purchases,CategoryQuery
+electronics orders,CategoryQuery
+orders with discount,DiscountQuery
+products with discount,DiscountQuery
+discount purchases,DiscountQuery
+sales with discount,DiscountQuery
+discounted orders,DiscountQuery
+top selling electronics product,TopProductQuery
+top buyer in system,TopUserQuery
+recent product purchases,RecentQuery
+accessories sales,CategoryQuery
+orders with high discount,DiscountQuery
+what did i buy,purchase_history
+show my purchases,purchase_history
+where was my product delivered,location_query
+what is the price of product,price_query
+when did i buy this,purchase_date

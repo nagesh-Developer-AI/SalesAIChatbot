@@ -1,0 +1,51 @@
+Question,Intent
+who bought microphone,ProductQuery
+who purchased laptop,ProductQuery
+users who bought samsung phone,ProductQuery
+list buyers of iphone,ProductQuery
+customers who purchased headphones,ProductQuery
+show purchases for aisha410,UserQuery
+what did aisha410 buy,UserQuery
+orders by aisha410,UserQuery
+purchase history of rohit22,UserQuery
+products bought by tarun247,UserQuery
+sales in pune,LocationQuery
+orders from bangalore,LocationQuery
+purchases in mumbai,LocationQuery
+transactions in delhi,LocationQuery
+products sold in hyderabad,LocationQuery
+products above 50000,PriceQuery
+items costing more than 20000,PriceQuery
+orders above 10000,PriceQuery
+purchases greater than 30000,PriceQuery
+products priced above 15000,PriceQuery
+purchases after 2024,DateQuery
+orders after 2023,DateQuery
+sales after 2022,DateQuery
+products bought after 2021,DateQuery
+transactions after 2020,DateQuery
+who bought camera,ProductQuery
+buyers of gaming console,ProductQuery
+who purchased bluetooth speaker,ProductQuery
+users who bought printer,ProductQuery
+customers who purchased monitor,ProductQuery
+show purchases for priya11,UserQuery
+orders by rahul55,UserQuery
+what did ramesh21 buy,UserQuery
+purchase history of manav468,UserQuery
+products bought by parth167,UserQuery
+sales in chennai,LocationQuery
+orders from kolkata,LocationQuery
+purchases in ahmedabad,LocationQuery
+transactions in jaipur,LocationQuery
+products sold in surat,LocationQuery
+products above 60000,PriceQuery
+orders above 40000,PriceQuery
+items costing more than 5000,PriceQuery
+purchases greater than 25000,PriceQuery
+products priced above 1000,PriceQuery
+purchases after 2019,DateQuery
+orders after 2018,DateQuery
+sales after 2017,DateQuery
+products bought after 2016,DateQuery
+transactions after 2015,DateQuery

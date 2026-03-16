@@ -1,0 +1,6 @@
+# Number of terms = 5
+0	ProductQuery
+1	UserQuery
+2	LocationQuery
+3	PriceQuery
+4	DateQuery

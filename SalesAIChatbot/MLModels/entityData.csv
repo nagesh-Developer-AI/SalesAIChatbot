@@ -1,0 +1,36 @@
+Entity,Type
+Microphone,Product
+Laptop,Product
+Phone,Product
+Printer,Product
+Monitor,Product
+Headphones,Product
+Camera,Product
+Bluetooth Speaker,Product
+Gaming Console,Product
+Backpack,Product
+Shoes,Product
+Watch,Product
+Tablet,Product
+Keyboard,Product
+Mouse,Product
+Pune,Location
+Mumbai,Location
+Bangalore,Location
+Delhi,Location
+Hyderabad,Location
+Chennai,Location
+Kolkata,Location
+Ahmedabad,Location
+Jaipur,Location
+Surat,Location
+Electronics,Category
+Accessories,Category
+Fashion,Category
+Office,Category
+Gaming,Category
+Audio,Category
+Computers,Category
+Mobile,Category
+Wearables,Category
+Home Appliances,Category
